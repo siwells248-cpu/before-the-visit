@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Before the Visit ---
+# Secrets: never commit API keys (.env is also covered above)
+.env.*
+# ...except the template, which holds no real key
+!.env.example
+.streamlit/secrets.toml
+
+# Real symptom logs stay on this machine only
+data/
+*.tmp
+
+# OS / editor
+.DS_Store
