@@ -1,0 +1,11 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA. Not a real person.",
+  "condition": "type 2 diabetes",
+  "entries": [
+    {"id": "s1a", "date": "2026-11-02", "category": "Very thirsty or urinating often", "severity": 3, "notes": "Up twice in the night to use the bathroom again. Drinking a lot more water than usual."},
+    {"id": "s1b", "date": "2026-11-06", "category": "Medication side effect or question", "severity": 4, "notes": "Started metformin last week. Stomach upset most mornings after taking it with breakfast."},
+    {"id": "s1c", "date": "2026-11-12", "category": "Tired or low energy", "severity": 3, "notes": "Wiped out by mid-afternoon most days this week. Not sure if it's the new medicine or just work."},
+    {"id": "s1d", "date": "2026-11-18", "category": "High blood sugar reading", "severity": 2, "notes": "Fasting reading 168 this morning. Most mornings have been in the 150s."},
+    {"id": "s1e", "date": "2026-11-25", "category": "Diet or eating question", "severity": 2, "notes": "Not sure how many carbs I should be eating at dinner. Rice is a big part of our meals."}
+  ]
+}

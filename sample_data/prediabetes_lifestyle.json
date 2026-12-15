@@ -1,0 +1,10 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA. Not a real person.",
+  "condition": "prediabetes",
+  "entries": [
+    {"id": "s3a", "date": "2026-10-15", "category": "Weight change", "severity": 2, "notes": "Down 4 pounds since starting evening walks. Want to know if this is enough."},
+    {"id": "s3b", "date": "2026-11-01", "category": "Numbness or tingling in hands/feet", "severity": 3, "notes": "Tingling in both feet a few nights this week, mostly when lying down."},
+    {"id": "s3c", "date": "2026-11-10", "category": "Foot sore, cut or skin change", "severity": 2, "notes": "Small blister on my heel from new shoes that's taking a while to heal."},
+    {"id": "s3d", "date": "2026-11-22", "category": "Other", "severity": 1, "notes": "Mom had type 2 diabetes. Wondering how often my A1C should be checked."}
+  ]
+}

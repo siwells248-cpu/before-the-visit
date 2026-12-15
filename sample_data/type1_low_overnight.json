@@ -1,0 +1,10 @@
+{
+  "_note": "SYNTHETIC SAMPLE DATA. Not a real person.",
+  "condition": "type 1 diabetes",
+  "entries": [
+    {"id": "s2a", "date": "2026-10-28", "category": "Low blood sugar / shaky or sweaty", "severity": 4, "notes": "Woke up sweaty and shaky around 3am. Meter said 58. Had juice and felt better in 15 minutes."},
+    {"id": "s2b", "date": "2026-11-04", "category": "Low blood sugar / shaky or sweaty", "severity": 4, "notes": "Another overnight low after a long evening run. 61 at 2:30am."},
+    {"id": "s2c", "date": "2026-11-15", "category": "Mood, stress or sleep", "severity": 3, "notes": "Nervous about going to sleep after exercise days. Setting alarms to check, which wrecks my sleep."},
+    {"id": "s2d", "date": "2026-11-20", "category": "Blurry vision", "severity": 2, "notes": "Vision a bit blurry in the evening a couple of times. Last eye exam was over a year ago."}
+  ]
+}
